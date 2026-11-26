@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# @keepalive-managed
 # robweb: keep the site server alive in a detached screen session (robweb), port 6980, for robweb.wolf.uk.com.
 #   ./start.sh            start (no-op if running)
 #   ./start.sh restart    stop then start
